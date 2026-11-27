@@ -1,0 +1,20 @@
+# Build outputs
+target/
+*.war
+*.class
+src/main/webapp/WEB-INF/classes/
+src/main/webapp/WEB-INF/lib/
+
+# Downloaded tools & local Maven cache
+tools/
+.m2/
+data/
+
+# IDE & OS files
+.vscode/
+.classpath
+.project
+.settings/
+*.log
+.DS_Store
+Thumbs.db
